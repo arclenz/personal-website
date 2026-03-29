@@ -1,0 +1,41 @@
+---
+const tools = [
+  { name: "TypeScript", icon: "TS" },
+  { name: "Node.js", icon: "N" },
+  { name: "React", icon: "R" },
+  { name: "Next.js", icon: "Nx" },
+  { name: "Astro", icon: "A" },
+  { name: "PostgreSQL", icon: "PG" },
+  { name: "Docker", icon: "D" },
+  { name: "Linux", icon: "L" },
+  { name: "Git", icon: "G" },
+  { name: "Bash", icon: "B" },
+];
+---
+
+<section id="stack" class="py-32 px-6">
+  <div class="max-w-3xl mx-auto">
+
+    <h2 class="font-mono text-accent text-sm tracking-widest uppercase mb-4">
+      // stack
+    </h2>
+
+    <p class="text-text-dim text-lg mb-12">
+      Whatever the job needs. These are the tools I reach for most.
+    </p>
+
+    <div class="flex flex-wrap gap-3">
+      {tools.map((tool) => (
+        <div class="group flex items-center gap-3 px-4 py-3 bg-surface border border-border rounded-lg hover:border-accent/30 transition-all duration-300">
+          <span class="font-mono text-accent text-xs font-bold w-6 text-center">
+            {tool.icon}
+          </span>
+          <span class="font-mono text-text text-sm">
+            {tool.name}
+          </span>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

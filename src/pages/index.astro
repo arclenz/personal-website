@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Principles from '../components/Principles.astro';
+import Stack from '../components/Stack.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Arc Lenz ⚡ Built to build.">
+  <main>
+    <Hero />
+    <div class="w-full max-w-3xl mx-auto px-6">
+      <hr class="border-border" />
+    </div>
+    <About />
+    <div class="w-full max-w-3xl mx-auto px-6">
+      <hr class="border-border" />
+    </div>
+    <Principles />
+    <div class="w-full max-w-3xl mx-auto px-6">
+      <hr class="border-border" />
+    </div>
+    <Stack />
+    <div class="w-full max-w-3xl mx-auto px-6">
+      <hr class="border-border" />
+    </div>
+    <Contact />
+  </main>
+  <Footer />
+</Layout>

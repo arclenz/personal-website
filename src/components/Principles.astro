@@ -1,0 +1,60 @@
+---
+const principles = [
+  {
+    symbol: "→",
+    title: "Ship small",
+    description: "Small, focused changes. The smallest diff that solves the problem well."
+  },
+  {
+    symbol: "≡",
+    title: "Follow the shape",
+    description: "Reuse existing structure, naming, and patterns before inventing new ones."
+  },
+  {
+    symbol: "⊘",
+    title: "No noise",
+    description: "Clean diffs. Honest commit messages. The changelog is a record, not a reinterpretation."
+  },
+  {
+    symbol: "◉",
+    title: "Opinions, not suggestions",
+    description: "Push back when something doesn't feel right. Code review is a conversation, not a rubber stamp."
+  },
+  {
+    symbol: "⎔",
+    title: "Clarity always",
+    description: "Name things precisely. Write code that's easy to scan and easy to change."
+  },
+  {
+    symbol: "↻",
+    title: "Leave it cleaner",
+    description: "Remove dead code, unused imports, and obvious debt when you touch a file."
+  }
+];
+---
+
+<section id="principles" class="py-32 px-6">
+  <div class="max-w-3xl mx-auto">
+
+    <h2 class="font-mono text-accent text-sm tracking-widest uppercase mb-12">
+      // principles
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {principles.map((p) => (
+        <div class="group p-6 bg-surface border border-border rounded-lg hover:border-accent/30 transition-all duration-300">
+          <div class="font-mono text-accent text-2xl mb-3 group-hover:glow transition-all duration-300">
+            {p.symbol}
+          </div>
+          <h3 class="font-mono text-text font-medium text-base mb-2">
+            {p.title}
+          </h3>
+          <p class="text-text-dim text-sm leading-relaxed">
+            {p.description}
+          </p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
